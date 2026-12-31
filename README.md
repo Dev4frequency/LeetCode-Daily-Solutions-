@@ -2804,6 +2804,7 @@ THIS ENTIRE OPEN SOURCE REPO ( HAS ) SOLUTIONS OF ALL THE PROBLEMS EXISTING WITH
 | [1584-min-cost-to-connect-all-points](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/1697-checking-existence-of-edge-length-limited-paths/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/1782-count-pairs-of-nodes/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/2039-the-time-when-the-network-becomes-idle/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Dev4frequency/LeetCode-Daily-Solutions-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
